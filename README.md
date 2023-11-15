@@ -1,1 +1,0 @@
-#hsh - A simple shell
